@@ -1,0 +1,9 @@
+# Archivos temporales y de registro
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Configuración con credenciales y claves
+config.json
+/claves/
